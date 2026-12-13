@@ -1,0 +1,17 @@
+{
+  "title": "Anagnoraxis 网络检测",
+  "summary": "在浏览器中对照 DNS 解析结果、IPv4 和 IPv6 连通性、HTTPS 响应时间，帮助排查网页打开缓慢的原因。",
+  "category": "tool",
+  "tags": [],
+  "madeWith": [],
+  "story": "测速很快，为什么打开网页还是慢？做这组工具时，我把这个问题拆成几步，让读者先看域名怎么解析，再分别观察连接和响应，旁边配了中文排查指南。\n\n比如在 DNS 页用公开的 example.com 查询 A 记录，2026-12-13 这次检测中两处返回的地址集合一致，缓存剩余时间却相差三秒。一个小差别正好说明，比较时应该先看两边回答了什么，再看 TTL。公共解析服务只能反映部分观察点，建议用公开域名体验。\n\n我是 Anagnoraxis，AI 深度参与实现和整理。项目参考了 yt1988 等上游实践，项目说明及验证范围见 https://anagnoraxis.com/builds/network-check/ 。",
+  "cover": "/covers/anagnoraxis-26.svg",
+  "screenshots": [],
+  "liveUrl": "https://net.anagnoraxis.com/",
+  "author": "Anagnoraxis",
+  "authorUrl": "https://github.com/Anagnoraxis",
+  "votes": 0,
+  "issueNumber": 26,
+  "featured": false,
+  "date": "2026-12-13"
+}
