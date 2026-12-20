@@ -1,0 +1,25 @@
+{
+    "title":  "流星锤打稻草人 SCARECROW SMASHER",
+    "summary":  "免费铁球竞技场动作肉鸽网页游戏：只需移动走位，链条铁球自动加速挥舞，击碎八波稻草人与稻草人王。",
+    "category":  "minigame",
+    "tags":  [
+                 "竞技场动作",
+                 "肉鸽割草",
+                 "波次生存",
+                 "网页游戏"
+             ],
+    "madeWith":  [
+                     "Claude Code"
+                 ],
+    "story":  "由 Ant Games 使用 Claude Code 辅助开发的免费单人竞技场动作游戏，无需下载、无需注册、不靠花钱变强。快速移动让铁球变金，绕小圈烧至白热打出最高伤害。含 26+6 张可强化卡片、30 级永久成长、十个夜晚与自定义挑战夜，单局约 10 分钟，支持中英文。",
+    "cover":  "https://antgames.ai/games/scarecrow-smasher/thumb.jpg",
+    "screenshots":  [
+                        "https://antgames.ai/games/scarecrow-smasher/thumb.jpg"
+                    ],
+    "liveUrl":  "https://antgames.ai/zh/play/scarecrow-smasher/",
+    "author":  "Ant Games",
+    "authorUrl":  "https://antgames.ai/zh/",
+    "votes":  0,
+    "featured":  false,
+    "date":  "2026-12-03"
+}

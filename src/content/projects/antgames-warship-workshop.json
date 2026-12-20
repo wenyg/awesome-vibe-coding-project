@@ -1,0 +1,26 @@
+{
+    "title":  "战舰工坊 WARSHIP WORKSHOP",
+    "summary":  "免费 3D 太空战舰建造与自动对决网页游戏：用 289 种零件拼装战舰，定好战术点开战，挑战 1000 名在线天梯。",
+    "category":  "minigame",
+    "tags":  [
+                 "3D战舰",
+                 "策略建造",
+                 "太空自走棋",
+                 "网页游戏"
+             ],
+    "madeWith":  [
+                     "Claude Code",
+                     "Three.js"
+                 ],
+    "story":  "由 Ant Games 使用 Claude Code 辅助开发打造的免费 3D 浏览器策略游戏，无需下载、无需注册、不靠花钱变强。支持逐件拼装或一键自动设计，含 30 种船体（440 至 5200 吨）与 289 种零件，对战获得战功逐个解锁。单局最长 90 秒，支持中英文切换。",
+    "cover":  "https://antgames.ai/games/warship-workshop/thumb.jpg",
+    "screenshots":  [
+                        "https://antgames.ai/games/warship-workshop/thumb.jpg"
+                    ],
+    "liveUrl":  "https://antgames.ai/zh/play/warship-workshop/",
+    "author":  "Ant Games",
+    "authorUrl":  "https://antgames.ai/zh/",
+    "votes":  0,
+    "featured":  false,
+    "date":  "2026-12-03"
+}

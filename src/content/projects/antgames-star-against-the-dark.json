@@ -1,0 +1,25 @@
+{
+    "title":  "孤星破暗 STAR AGAINST THE DARK",
+    "summary":  "免费太空肉鸽割草网页游戏：扮演新生恒星，甩动环绕行星作武器，行星连珠射出光束，撑过五个纪元击败五位首领。",
+    "category":  "minigame",
+    "tags":  [
+                 "太空肉鸽",
+                 "弹幕割草",
+                 "每日挑战",
+                 "无尽模式"
+             ],
+    "madeWith":  [
+                     "Claude Code"
+                 ],
+    "story":  "由 Ant Games 使用 Claude Code 辅助开发的免费太空幸存者肉鸽游戏，无需下载、无需注册、不靠花钱变强。含 13 颗可升华行星、8 种恒星武器、25 种被动、29 件遗物、6 颗可选恒星与 5 个多阶段首领，支持熵等级 0-10、每日挑战与无尽模式，中英文双语。",
+    "cover":  "https://antgames.ai/games/star-against-the-dark/thumb.jpg",
+    "screenshots":  [
+                        "https://antgames.ai/games/star-against-the-dark/thumb.jpg"
+                    ],
+    "liveUrl":  "https://antgames.ai/zh/play/star-against-the-dark/",
+    "author":  "Ant Games",
+    "authorUrl":  "https://antgames.ai/zh/",
+    "votes":  0,
+    "featured":  false,
+    "date":  "2026-12-03"
+}

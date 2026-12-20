@@ -1,0 +1,25 @@
+{
+    "title":  "桥梁压力测试 BRIDGE STRESS TEST",
+    "summary":  "免费物理造桥模拟网页游戏：用木材、麻绳、铁和钢材画桥让火车通过，实时受力颜色与慢动作回放指出断裂杆件。",
+    "category":  "minigame",
+    "tags":  [
+                 "物理模拟",
+                 "造桥",
+                 "火车",
+                 "每日挑战"
+             ],
+    "madeWith":  [
+                     "Claude Code"
+                 ],
+    "story":  "由 Ant Games 使用 Claude Code 辅助开发的免费浏览器物理工程模拟游戏，无需下载、无需注册、不靠花钱变强。共 60 关分属 5 条线路，包含风、雪、洪水、地震与开启桥，附带沙盒模式、每日一桥、关卡编辑器及失败提示功能，支持中英文。",
+    "cover":  "https://antgames.ai/games/bridge-stress-test/thumb.jpg",
+    "screenshots":  [
+                        "https://antgames.ai/games/bridge-stress-test/thumb.jpg"
+                    ],
+    "liveUrl":  "https://antgames.ai/zh/play/bridge-stress-test/",
+    "author":  "Ant Games",
+    "authorUrl":  "https://antgames.ai/zh/",
+    "votes":  0,
+    "featured":  false,
+    "date":  "2026-12-03"
+}
