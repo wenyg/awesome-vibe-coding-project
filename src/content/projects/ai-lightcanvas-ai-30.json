@@ -1,0 +1,27 @@
+{
+  "title": "轻画 AI（LightCanvas AI）",
+  "summary": "写一句中文就能免费生成透明 PNG，放进幻灯片或游戏背包里，不用先抠图，也不用注册。",
+  "category": "website",
+  "tags": [
+    "免费AI生图",
+    "透明PNG",
+    "游戏素材",
+    "文生图"
+  ],
+  "madeWith": [
+    "Codex",
+    "ChatGPT"
+  ],
+  "story": "一次做游戏道具图标，我们把透明 PNG 缩到 48 像素，结果小螃蟹只占了约 16 像素。原来四周那些几乎看不见的像素也占了位置。\n\n于是我们在生成页加了透明边距检查。可以试试「一只橘红色的小螃蟹，举着一把黄铜钥匙，粗轮廓游戏图标」，生成后在深浅底色上看看边缘，再决定要留多少空白。网页标准文生图免费，高清优先另收费。",
+  "cover": "/covers/ai-lightcanvas-ai-30.jpg",
+  "screenshots": [
+    "/covers/ai-lightcanvas-ai-30-1.jpg"
+  ],
+  "liveUrl": "https://lightcanvasai.com/zh-hans/free-transparent-png-generator/?utm_source=zaowuguan",
+  "author": "轻画 AI 开发者",
+  "authorUrl": "https://github.com/wanggeorge978-web",
+  "votes": 0,
+  "issueNumber": 30,
+  "featured": false,
+  "date": "2026-12-23"
+}
