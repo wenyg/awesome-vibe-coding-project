@@ -1,0 +1,18 @@
+{
+  "title": "Bopbop",
+  "summary": "Bopbop 把敲鸡蛋、洗地毯等生活小动作做成 14 款声音与画面同步的免费网页玩具。",
+  "category": "website",
+  "tags": [],
+  "madeWith": [
+    "Claude Code"
+  ],
+  "cover": "/covers/bopbop-28.svg",
+  "screenshots": [],
+  "liveUrl": "https://www.bopbop.toys/",
+  "author": "zhangdashan",
+  "authorUrl": "https://github.com/zhangdashan",
+  "votes": 0,
+  "issueNumber": 28,
+  "featured": false,
+  "date": "2026-12-23"
+}
