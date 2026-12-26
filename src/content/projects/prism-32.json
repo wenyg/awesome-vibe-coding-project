@@ -1,0 +1,26 @@
+{
+  "title": "Prism",
+  "summary": "切换语言并放大文字，检查翻译后的按钮标签有没有被截断。",
+  "category": "tool",
+  "tags": [
+    "前端",
+    "本地化",
+    "无障碍",
+    "测试"
+  ],
+  "madeWith": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "story": "英文按钮刚好能放下文字，换成泰米尔语后，末尾的字却看不见了。我从这个设计问题出发，借助 AI 将界面想法做成可以操作的网页，并在 Windows 上测试。现在可以改变按钮宽度、比较换行效果，还能检查两份本地 JSON 翻译文件。",
+  "cover": "/covers/prism-32.svg",
+  "screenshots": [],
+  "liveUrl": "https://thamaraiselvans2005.github.io/prism/",
+  "repoUrl": "https://github.com/ThamaraiselvanS2005/prism",
+  "author": "ThamaraiselvanS2005",
+  "authorUrl": "https://github.com/ThamaraiselvanS2005",
+  "votes": 0,
+  "issueNumber": 32,
+  "featured": false,
+  "date": "2026-12-26"
+}
