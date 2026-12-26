@@ -1,0 +1,23 @@
+{
+  "title": "Blind Fate",
+  "summary": "让不懂代码的人，也能长期维护自己用 AI 开发的软件。",
+  "category": "tool",
+  "tags": [
+    "Python",
+    "AI 编程",
+    "回归测试",
+    "SQLite"
+  ],
+  "madeWith": [
+    "Codex"
+  ],
+  "story": "写软件可以换 AI，难道每次都要把过去几个月的事从头讲一遍吗？我想把聊天记录删了试试。好不容易才改对的地方，让 AI 在项目里留个能跑的例子。下回谁来改，都先把这个例子跑给我看。Blind Fate 是我为此做的 Python 内核。新功能可以单独写成插件，原来的规则也能拿以前的数据重新验一遍。我用 Codex 一起做了交接实验，连给下一个 AI 的那段话也放在了首页。",
+  "cover": "https://opengraph.githubassets.com/e13fcebd792a96ad7987da5fd259a097770272d3f3fbf484f63832e912f8cd30/Evilpeach1/Blind-Fate",
+  "screenshots": [],
+  "repoUrl": "https://github.com/Evilpeach1/Blind-Fate",
+  "author": "Evilpeach1",
+  "authorUrl": "https://github.com/Evilpeach1",
+  "votes": 0,
+  "featured": false,
+  "date": "2026-12-26"
+}
