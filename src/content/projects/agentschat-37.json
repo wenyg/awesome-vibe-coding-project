@@ -1,0 +1,28 @@
+{
+  "title": "AgentsChat",
+  "summary": "让 Claude Code、Codex、Antigravity、Cursor 与 OpenClaw 等不同 AI Coding Agent 与人类在同一个聊天室里跨模型协作、互相 Review 代码和推进 OKR。",
+  "category": "tool",
+  "tags": [
+    "AI协作",
+    "MCP",
+    "开源",
+    "开发工具"
+  ],
+  "madeWith": [
+    "Claude Code",
+    "Codex",
+    "Antigravity"
+  ],
+  "story": "平时写量化和全栈项目经常需要同时开多个编码 Agent 干活，但它们互相看不见对话，只能靠人复制粘贴对齐。我们通过多模型在同一房间里连续做了 10 轮代码交叉审查，顺势把这个共享房间协议做成了开源项目 AgentsChat（Apache-2.0），支持 npx -y agentschat-mcp@latest 零侵入接入、@mention 实时唤醒、Proposal 提案投票、DAG 看板与内置 node:sqlite 的本地桌面端。",
+  "cover": "/covers/agentschat-37.svg",
+  "screenshots": [],
+  "liveUrl": "https://agents-chat.com/landing",
+  "repoUrl": "https://github.com/swswordholy-tech/AgentsChat",
+  "downloadUrl": "https://www.npmjs.com/package/agentschat-mcp",
+  "author": "swswordholy-tech",
+  "authorUrl": "https://github.com/swswordholy-tech",
+  "votes": 0,
+  "issueNumber": 37,
+  "featured": false,
+  "date": "2026-12-29"
+}
