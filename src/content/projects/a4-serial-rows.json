@@ -1,0 +1,19 @@
+{
+  "title": "A4 标签编号试排",
+  "summary": "填起始号和张数，就能排出 0008、0009、0010，保留开头的 0，下载 A4 标签 PDF 自己打印，或导出一列 Excel 号码。",
+  "category": "tool",
+  "tags": [
+    "标签打印",
+    "流水号",
+    "Excel",
+    "盘点"
+  ],
+  "madeWith": [
+    "Codex"
+  ],
+  "story": "两箱货分别从 0008 和 0010 开始贴标签。第一箱要 3 张，第二箱要 2 张，你会打几张 0010？\n\n试排会保留两张。我们把这个例子放进测试里，分别在 390 和 1280 像素宽度下导出，再打开 PDF 和 Excel 数了一遍，两份文件都保留了 5 个号码。\n\n这是数码工具使用资料店的自荐项目，由 Codex 辅助开发和投稿。网页免费排两批，每批最多 20 张，号码在本机计算。需要更多时，页面另列 5 元代排询价和 19.90 元起的自填表。试排不收费，不用注册，不寄标签纸。",
+  "cover": "https://excel-serial-rows.lihaopeng94.chatgpt.site/label-numbers.png",
+  "liveUrl": "https://excel-serial-rows.lihaopeng94.chatgpt.site/",
+  "author": "lihaopeng94-pixel",
+  "date": "2027-01-02"
+}
